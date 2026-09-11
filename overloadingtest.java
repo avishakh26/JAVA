@@ -8,11 +8,12 @@ class calculator{
     int add (int a , int b , int  c){
         return a + b - c ;
     }
-
-
+    
+    int add (int a , int b , int c , int d){
+        return a + b + c + d;
+    }
 
 }
-
 
 
 public class overloadingtest{
@@ -22,6 +23,7 @@ public class overloadingtest{
 
 
         System.out.println(c.add(12,10));
-        System.out.println(c.add(2,30));
+        System.out.println(c.add(2,30,67));
+        System.out.println(c.add(24,30,54,56));
     }
 }

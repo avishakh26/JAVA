@@ -5,20 +5,20 @@ class animal{
 }
 
 class dog extends animal{
-    @Override
+    
     void sounds(){
         System.out.println("Dog do gheu");
     }
 }
 
 
-
 public class override{
     public static void main(String[] args){
         
         dog d = new dog();
-        d.sounds();
-        
+    
+        d.sounds(); 
+
 
     }
 }

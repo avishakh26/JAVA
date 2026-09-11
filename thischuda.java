@@ -26,7 +26,7 @@ public class thischuda {
     public static void main(String[] args) {
 
         Person p1 = new Person("Avishakh", 34);
-        Person p2 = new Person("Rahim", 65 , "No hair");
+        Person p2 = new Person("Rahim", 65 , "Black");
 
         p1.display();
         p2.display();
